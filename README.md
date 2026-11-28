@@ -2,6 +2,12 @@
 
 SaveLab is a native Android utility for backing up PS5 saves and reviewing and exporting GTA VI story-save edits for title `PPSA01547`.
 
+## Download for Android
+
+[Download the SaveLab 0.5.0 APK](https://github.com/meek72911/Gta6-savelab-android/releases/download/v0.5.0/SaveLab-Android-0.5.0-debug.apk) · [Release notes and SHA-256](https://github.com/meek72911/Gta6-savelab-android/releases/tag/v0.5.0)
+
+Requires Android 9 or later. Open the downloaded APK on your phone to install it. Android may ask you to allow installation from your browser or file manager.
+
 ## What it does
 
 - Discovers a PS5 on the same network and backs up saves after account approval.
