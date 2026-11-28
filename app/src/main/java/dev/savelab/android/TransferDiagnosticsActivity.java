@@ -56,7 +56,7 @@ public final class TransferDiagnosticsActivity extends Activity {
         address.setHint("PS5 private IPv4 address");
         address.setSingleLine();
         address.setInputType(InputType.TYPE_CLASS_PHONE);
-        address.setText("192.168.1.13");
+
         page.addView(address);
 
         account = new EditText(this);
@@ -84,7 +84,7 @@ public final class TransferDiagnosticsActivity extends Activity {
         page.addView(logView);
 
         if (saved != null) {
-            address.setText(saved.getString("address", "192.168.1.13"));
+            address.setText(saved.getString("address", ""));
             String[] previous = saved.getStringArray("results");
             if (previous != null && previous.length == TESTS.length) {
                 for (int i = 0; i < previous.length; i++) {
